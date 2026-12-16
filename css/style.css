@@ -314,7 +314,7 @@ a:focus {
 
 .header .content-inner {
     padding: 100px 30px;
-    background: url(../img/profile.jpg) right bottom no-repeat;
+    background: url(../img/abubakar-tanko.png) right bottom no-repeat;
     background-size: contain;
 }
 
@@ -370,6 +370,25 @@ a:focus {
 
 .large-btn .btn i {
     margin-right: 8px;
+}
+
+.large-btn .resume-download {
+    font-weight: 600;
+    letter-spacing: .4px;
+}
+
+.large-btn .resume-download i {
+    font-size: 18px;
+}
+
+@media (max-width: 575.98px) {
+    .large-btn .btn {
+        width: 100%;
+    }
+
+    .large-btn .btn + .btn {
+        margin-top: 1px;
+    }
 }
 
 .large-btn .btn::after {
