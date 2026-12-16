@@ -13,6 +13,53 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
   });
 });
 
+const projectFilters = document.querySelectorAll(".project-filters button");
+const projectCards = document.querySelectorAll(".project-card");
+
+projectFilters.forEach((filterButton) => {
+  filterButton.addEventListener("click", () => {
+    const filter = filterButton.dataset.filter;
+
+    projectFilters.forEach((button) => {
+      button.classList.toggle("active", button === filterButton);
+    });
+
+    projectCards.forEach((card) => {
+      card.hidden = filter !== "all" && card.dataset.category !== filter;
+    });
+  });
+});
+
+const imageDialog = document.querySelector(".image-dialog");
+const dialogImage = imageDialog?.querySelector("img");
+
+document.querySelectorAll(".project-image-button").forEach((previewButton) => {
+  previewButton.addEventListener("click", () => {
+    if (!imageDialog || !dialogImage) return;
+    dialogImage.src = previewButton.dataset.preview;
+    dialogImage.alt = previewButton.querySelector("img")?.alt ?? "";
+    imageDialog.showModal();
+  });
+});
+
+imageDialog?.querySelector(".dialog-close")?.addEventListener("click", () => {
+  imageDialog.close();
+});
+
+imageDialog?.addEventListener("click", (event) => {
+  if (event.target === imageDialog) imageDialog.close();
+});
+
+const backToTop = document.querySelector(".back-to-top");
+
+window.addEventListener(
+  "scroll",
+  () => {
+    backToTop?.classList.toggle("visible", window.scrollY > 240);
+  },
+  { passive: true },
+);
+
 const sections = [...document.querySelectorAll(".panel[id]")];
 const navigationLinks = [...document.querySelectorAll(".nav-links a")];
 
