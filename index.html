@@ -7,623 +7,230 @@
       name="description"
       content="Portfolio of Abubakar Tanko, a full-stack developer, GIS engineer, data specialist, and ICT professional."
     />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-
-    <!-- CSS Libraries -->
-    <link
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link href="lib/slick/slick.css" rel="stylesheet" />
-    <link href="lib/slick/slick-theme.css" rel="stylesheet" />
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
-
-    <!-- Favicon icon -->
-    <link rel="shortcut icon" type="image/png" href="/img/abubakar-tanko.png" />
-
-    <!-- Template Stylesheet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" type="image/png" href="img/abubakar-tanko.png" />
     <link href="css/style.css" rel="stylesheet" />
   </head>
 
-  <body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <div class="wrapper">
-      <div class="sidebar">
-        <div class="sidebar-header">
-          <img src="/img/abubakar-tanko.png" alt="Abubakar Tanko" />
-        </div>
-        <div class="sidebar-content">
-          <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-            <a href="#" class="navbar-brand">Navigation</a>
-            <button
-              type="button"
-              class="navbar-toggler"
-              data-toggle="collapse"
-              data-target="#navbarCollapse"
-            >
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-              <ul class="nav navbar-nav">
-                <li class="nav-item">
-                  <a class="nav-link" href="#header"
-                    >Home<i class="fa fa-home"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#about"
-                    >About<i class="fa fa-address-card"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#education"
-                    >Education<i class="fa fa-school"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#experience"
-                    >Experience<i class="fa fa-star"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#service"
-                    >Service<i class="fa fa-tasks"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#portfolio"
-                    >Portfolio<i class="fa fa-file-archive"></i
-                  ></a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="#contact"
-                    >Contact<i class="fa fa-envelope"></i
-                  ></a>
-                </li>
-              </ul>
-            </div>
+  <body>
+    <main class="page-shell">
+      <div class="browser-bar" aria-hidden="true">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+      </div>
+
+      <div class="portfolio-shell">
+        <header class="topbar">
+          <a class="brand" href="#home" aria-label="Go to home">
+            <i class="fa-solid fa-code"></i>
+            <span>Abubakar Tanko</span>
+          </a>
+
+          <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <nav class="nav-links" aria-label="Main navigation">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
           </nav>
-        </div>
-        <div class="sidebar-footer">
-          <a href="https://github.com/abubakrjr"
-            ><i class="fab fa-github"></i
-          ></a>
-          <a href="https://twitter.com/abubakartanko99"
-            ><i class="fab fa-twitter"></i
-          ></a>
-          <a href="https://web.facebook.com/abubakartanko99"
-            ><i class="fab fa-facebook-f"></i
-          ></a>
-          <a href="https://ng.linkedin.com/in/abubakartanko99"
-            ><i class="fab fa-linkedin-in"></i
-          ></a>
-        </div>
-      </div>
-      <div class="content">
-        <!-- Header Start -->
-        <div class="header" id="header">
-          <div class="content-inner">
-            <p>I'm</p>
-            <h1>Abubakar Tanko</h1>
-            <h2></h2>
-            <div class="typed-text">
-              Full-Stack Developer, GIS Engineer, Data Specialist, ICT
-              Professional
+
+          <a class="talk-button" href="#contact">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Let's Talk</span>
+          </a>
+        </header>
+
+        <div class="portfolio-content">
+          <section class="hero panel" id="home">
+            <div class="hero-copy">
+              <p class="eyebrow">Hello, I'm</p>
+              <h1>Abubakar Tanko</h1>
+              <h2>Full Stack Web Developer</h2>
+              <p class="hero-text">
+                I build modern, responsive and user-friendly web applications
+                that solve real problems and serve people.
+              </p>
+              <div class="hero-actions">
+                <a class="primary-button" href="#projects">
+                  View Projects <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a
+                  class="secondary-button"
+                  href="Abubakar-Tanko-Resume.pdf"
+                  download="Abubakar-Tanko-Resume.pdf"
+                >
+                  <i class="fa-solid fa-download"></i> Download CV
+                </a>
+              </div>
+              <div class="stats">
+                <div><strong>5+</strong><span>Years Experience</span></div>
+                <div><strong>30+</strong><span>Projects Completed</span></div>
+                <div><strong>20+</strong><span>Happy Clients</span></div>
+              </div>
             </div>
-          </div>
-        </div>
-        <!-- Header End -->
 
-        <!-- Large Button Start -->
-        <div class="large-btn">
-          <div class="content-inner">
-            <a
-              class="btn resume-download"
-              href="Abubakar-Tanko-Resume.pdf"
-              download="Abubakar-Tanko-Resume.pdf"
-              target="_blank"
-              rel="noopener"
-              aria-label="Download Abubakar Tanko's resume as PDF"
-              title="Download Resume PDF"
-            >
-              <i class="far fa-file-pdf" aria-hidden="true"></i>
-              <span>Download Resume</span>
-            </a>
-            <a class="btn" href="#contact"
-              ><i class="fa fa-hands-helping"></i>Hire Me</a
-            >
-          </div>
-        </div>
-        <!-- Large Button End -->
+            <div class="hero-visual" aria-label="Portrait of Abubakar Tanko">
+              <div class="shape shape-one"></div>
+              <div class="shape shape-two"></div>
+              <img src="img/abubakar-tanko.png" alt="Abubakar Tanko" />
+            </div>
+          </section>
 
-        <!-- About Start -->
-        <div class="about" id="about">
-          <div class="content-inner">
-            <div class="content-header">
+          <section class="about panel" id="about">
+            <div class="profile-card">
+              <img src="img/profile.jpg" alt="Abubakar Tanko profile" />
+            </div>
+            <div class="about-copy">
               <h2>About Me</h2>
+              <p>
+                I'm a passionate technology professional who enjoys turning
+                ideas into scalable web applications. I love building clean
+                tools, GIS systems, data products and reliable digital solutions.
+              </p>
             </div>
-            <div class="row align-items-center">
-              <div class="col-md-6 col-lg-5">
-                <img src="/img/abubakar-tanko.png" alt="Abubakar Tanko" />
-              </div>
-              <div class="col-md-6 col-lg-7">
-                <p>
-                  Innovative, results-driven technology professional with a
-                  B.Sc. in Mathematics and more than five years of experience
-                  across full-stack web development, geospatial engineering,
-                  data science, and enterprise IT administration. I design
-                  scalable, offline-first solutions and translate analytical
-                  frameworks into secure, high-performance web applications,
-                  PWAs, and climate-tech platforms.
-                </p>
-                <a class="btn" href="#contact">Hire Me</a>
-              </div>
+            <ul class="about-facts">
+              <li><i class="fa-solid fa-calendar-days"></i><span>Based in Kaduna, Nigeria</span></li>
+              <li><i class="fa-solid fa-graduation-cap"></i><span>B.Sc. Mathematical Science</span></li>
+              <li><i class="fa-solid fa-heart"></i><span>Open to Remote Opportunities</span></li>
+            </ul>
+          </section>
+
+          <section class="skills panel" id="skills">
+            <h2>My Skills</h2>
+            <div class="skill-list">
+              <article><i class="fa-brands fa-html5"></i><span>HTML</span></article>
+              <article><i class="fa-brands fa-css3-alt"></i><span>CSS</span></article>
+              <article><i class="fa-brands fa-js"></i><span>JavaScript</span></article>
+              <article><i class="fa-brands fa-react"></i><span>React</span></article>
+              <article><i class="fa-solid fa-n"></i><span>Next.js</span></article>
+              <article><i class="fa-brands fa-node-js"></i><span>Node.js</span></article>
+              <article><i class="fa-solid fa-database"></i><span>MongoDB</span></article>
+              <article><i class="fa-solid fa-database"></i><span>MySQL</span></article>
             </div>
-            <div class="row">
-              <div class="col-md-6">
-                <div class="skills">
-                  <div class="skill-name">
-                    <p>Web Development</p>
-                    <p>85%</p>
-                  </div>
-                  <div class="progress">
-                    <div
-                      class="progress-bar"
-                      role="progressbar"
-                      aria-valuenow="85"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    ></div>
-                  </div>
-                  <div class="skill-name">
-                    <p>Front-End Development</p>
-                    <p>90%</p>
-                  </div>
-                  <div class="progress">
-                    <div
-                      class="progress-bar"
-                      role="progressbar"
-                      aria-valuenow="90"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    ></div>
+          </section>
+
+          <section class="projects panel" id="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+              <article class="project-card">
+                <div class="project-preview store-preview">
+                  <div class="preview-window">
+                    <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                    <div class="preview-layout">
+                      <aside></aside>
+                      <div><b>New Collection</b><span class="fake-button"></span><div class="product-image"></div></div>
+                    </div>
                   </div>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="skills">
-                  <div class="skill-name">
-                    <p>Data Analytics</p>
-                    <p>90%</p>
-                  </div>
-                  <div class="progress">
-                    <div
-                      class="progress-bar"
-                      role="progressbar"
-                      aria-valuenow="90"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    ></div>
-                  </div>
-                  <div class="skill-name">
-                    <p>Geospatial Engineering</p>
-                    <p>88%</p>
-                  </div>
-                  <div class="progress">
-                    <div
-                      class="progress-bar"
-                      role="progressbar"
-                      aria-valuenow="88"
-                      aria-valuemin="0"
-                      aria-valuemax="100"
-                    ></div>
-                  </div>
+                <h3>GeoField Tracker</h3>
+                <p>Offline GIS and field data collection PWA.</p>
+                <div class="project-links">
+                  <a href="https://geofieldtracker.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> Live Demo</a>
+                  <a href="https://github.com/abubakarjr" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source Code</a>
                 </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- About End -->
+              </article>
 
-        <!-- Education Start -->
-        <div class="education" id="education">
-          <div class="content-inner">
-            <div class="content-header">
-              <h2>Education</h2>
-            </div>
-            <div class="row align-items-center">
-              <div class="col-md-6">
-                <div class="edu-col">
-                  <span>2019<i>to</i>2025</span>
-                  <h3>B.Sc. Mathematical Science</h3>
-                  <h4>Data Science & Algorithm Design</h4>
-                  <p>Graduated from Kaduna State University (KASU) in 2025.</p>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="edu-col">
-                  <span>2023</span>
-                  <h3>Software Engineering Diploma</h3>
-                  <h4>Frontend Development</h4>
-                  <p>IhiFix Digital Academy.</p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="edu-col">
-                  <span>2025</span>
-                  <h3>Geospatial Data Science</h3>
-                  <h4>3MTT / NITDA / Data Science Nigeria</h4>
-                  <p>Certificate issued December 1, 2025.</p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="edu-col">
-                  <span>2025</span>
-                  <h3>Advanced Data Analysis & Visualization</h3>
-                  <h4>3MTT / NITDA / Data Science Nigeria</h4>
-                  <p>Certificate issued December 1, 2025.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Education End -->
-
-        <!-- Experience Start -->
-        <div class="experience" id="experience">
-          <div class="content-inner">
-            <div class="content-header">
-              <h2>Experience</h2>
-            </div>
-            <div class="row align-items-center">
-              <div class="col-md-6">
-                <div class="exp-col">
-                  <span>September 2025 <i>to</i> Present</span>
-                  <h3>ASAFU Group of Company</h3>
-                  <h4>Kaduna, Nigeria</h4>
-                  <h5>ICT Officer / Lead Developer</h5>
-                  <p>
-                    Lead enterprise IT modernization, full-stack development,
-                    GIS engineering, cloud migration, data governance, and
-                    technical project delivery.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="exp-col">
-                  <span>June 2025 <i>to</i> January 2026</span>
-                  <h3>Natview Foundation for Technology Innovation</h3>
-                  <h4>Kagarko, Kaduna State, Nigeria</h4>
-                  <h5>Local Technical Assistant</h5>
-                  <p>
-                    Managed ODK-based field infrastructure, biometric
-                    verification, mobile ICT4D tools, and secure data
-                    aggregation for primary healthcare systems.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="exp-col">
-                  <span>December 2024 <i>to</i> March 2025</span>
-                  <h3>Zerotech Agency Ltd / Vibes Meet LLC</h3>
-                  <h4>Remote</h4>
-                  <h5>Frontend Developer Intern</h5>
-                  <p>
-                    Built responsive React, TypeScript, and Chakra UI
-                    interfaces, improving engagement and delivery efficiency
-                    through reusable components and CI/CD workflows.
-                  </p>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="exp-col">
-                  <span>October 2016 <i>to</i> Present</span>
-                  <h3>Abunet Internet Cafe</h3>
-                  <h4>Kagarko, Kaduna State, Nigeria</h4>
-                  <h5>Chief Operating Officer</h5>
-                  <p>
-                    Direct commercial operations and digital registry services,
-                    deliver community technology training, and provide data-led
-                    business reporting with Power BI and Tableau.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Experience End -->
-
-        <!-- Service Start -->
-        <div class="service" id="service">
-          <div class="content-inner">
-            <div class="content-header">
-              <h2>Service</h2>
-            </div>
-            <div class="row align-items-center">
-              <div class="col-md-6">
-                <div class="srv-col">
-                  <i class="fa fa-desktop"></i>
-                  <h3>Front-End Web Development</h3>
-                  <p>
-                    Responsive, accessible interfaces using React, Next.js,
-                    TypeScript, Vite, and modern CSS frameworks.
-                  </p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="srv-col">
-                  <i class="fa fa-laptop"></i>
-                  <h3>Data Analytics</h3>
-                  <p>
-                    Statistical modeling, predictive analytics, and interactive
-                    dashboards built with Power BI and Tableau.
-                  </p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="srv-col">
-                  <i class="fa fa-chart-bar"></i>
-                  <h3>Geographic Information Systems</h3>
-                  <p>
-                    Offline-first web maps, spatial data analysis, GeoJSON
-                    engineering, and cadastral field workflows.
-                  </p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="srv-col">
-                  <i class="fa fa-newspaper"></i>
-                  <h3>ICT & Enterprise Support</h3>
-                  <p>
-                    Cloud migrations, infrastructure administration, ICT4D
-                    delivery, database management, and disaster recovery.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Service End -->
-
-        <!-- Portfolio Start -->
-        <div class="portfolio" id="portfolio">
-          <div class="content-inner">
-            <div class="content-header">
-              <h2>Portfolio</h2>
-            </div>
-            <div class="row">
-              <div class="col-lg-12">
-                <ul id="portfolio-flters">
-                  <li data-filter="*" class="filter-active">All</li>
-                  <li data-filter=".web-des">Web Development</li>
-                  <li data-filter=".web-dev">Front-End Development</li>
-                  <li data-filter=".dig-mar">Data Analytics</li>
-                </ul>
-              </div>
-            </div>
-            <div class="row portfolio-container">
-              <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                <div class="portfolio-wrap">
-                  <figure>
-                    <img src="img/portfolio-1.jpg" class="img-fluid" alt="" />
-                    <a
-                      href="img/portfolio-1.jpg"
-                      data-lightbox="portfolio"
-                      data-title="GeoField Tracker"
-                      class="link-preview"
-                      title="Preview"
-                      ><i class="fa fa-eye"></i
-                    ></a>
-                    <a
-                      href="https://geofieldtracker.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      class="link-details"
-                      title="Open GeoField Tracker"
-                      ><i class="fa fa-link"></i
-                    ></a>
-                    <a
-                      class="portfolio-title"
-                      href="https://geofieldtracker.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      >GeoField Tracker <span>Offline GIS PWA</span></a
-                    >
-                  </figure>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                <div class="portfolio-wrap">
-                  <figure>
-                    <img src="img/portfolio-2.jpg" class="img-fluid" alt="" />
-                    <a
-                      href="img/portfolio-2.jpg"
-                      class="link-preview"
-                      data-lightbox="portfolio"
-                      data-title="Cobweb GIS"
-                      title="Preview"
-                      ><i class="fa fa-eye"></i
-                    ></a>
-                    <a
-                      href="https://cobwebgis.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      class="link-details"
-                      title="Open Cobweb GIS"
-                      ><i class="fa fa-link"></i
-                    ></a>
-                    <a
-                      class="portfolio-title"
-                      href="https://cobwebgis.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      >Cobweb GIS <span>Interactive Land Mapping</span></a
-                    >
-                  </figure>
-                </div>
-              </div>
-
-              <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-                <div class="portfolio-wrap">
-                  <figure>
-                    <img src="img/portfolio-3.jpg" class="img-fluid" alt="" />
-                    <a
-                      href="img/portfolio-3.jpg"
-                      class="link-preview"
-                      data-lightbox="portfolio"
-                      data-title="KASU Student Portal"
-                      title="Preview"
-                      ><i class="fa fa-eye"></i
-                    ></a>
-                    <a
-                      href="https://kasuportal.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      class="link-details"
-                      title="Open KASU Student Portal"
-                      ><i class="fa fa-link"></i
-                    ></a>
-                    <a
-                      class="portfolio-title"
-                      href="https://kasuportal.vercel.app/"
-                      target="_blank"
-                      rel="noopener"
-                      >KASU Student Portal
-                      <span>Modern Web Application</span></a
-                    >
-                  </figure>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!-- Portfolio End -->
-
-        <!-- Contact Start -->
-        <div class="contact" id="contact">
-          <div class="content-inner">
-            <div class="content-header">
-              <h2>Contact</h2>
-            </div>
-            <div class="row align-items-center">
-              <div class="col-md-6">
-                <div class="contact-info">
-                  <p><i class="fa fa-user"></i>Abubakar Tanko</p>
-                  <p>
-                    <i class="fa fa-tag"></i>Full-Stack Developer & GIS Engineer
-                  </p>
-                  <p>
-                    <i class="fa fa-envelope"></i
-                    ><a href="mailto:abubakartanko99@gmail.com"
-                      >abubakartanko99@gmail.com</a
-                    >
-                  </p>
-                  <p>
-                    <i class="fa fa-phone"></i
-                    ><a href="tel:+2348038098851">+234-803-809-8851</a>
-                  </p>
-                  <p>
-                    <i class="fa fa-map-marker"></i>No. 43, Tafawa Balewa Way,
-                    Kaduna, Nigeria
-                  </p>
-                  <div class="social">
-                    <a class="btn" href="https://github.com/abubakarjr"
-                      ><i class="fab fa-github"></i
-                    ></a>
-                    <a class="btn" href="https://twitter.com/abubakartanko99"
-                      ><i class="fab fa-twitter"></i
-                    ></a>
-                    <a
-                      class="btn"
-                      href="https://web.facebook.com/abubakartanko99"
-                      ><i class="fab fa-facebook-f"></i
-                    ></a>
-                    <a
-                      class="btn"
-                      href="https://ng.linkedin.com/in/abubakartanko99"
-                      ><i class="fab fa-linkedin-in"></i
-                    ></a>
-                    <a
-                      class="btn"
-                      href="https://www.instagram.com/abubakartanko99/"
-                      ><i class="fab fa-instagram"></i
-                    ></a>
-                    <a
-                      class="btn"
-                      href="https://www.youtube.com/@abubakartanko99"
-                      ><i class="fab fa-youtube"></i
-                    ></a>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="form">
-                  <form>
-                    <div class="form-row">
-                      <div class="form-group col-md-6">
-                        <input
-                          type="text"
-                          class="form-control"
-                          placeholder="Your Name"
-                        />
-                      </div>
-                      <div class="form-group col-md-6">
-                        <input
-                          type="email"
-                          class="form-control"
-                          placeholder="Your Email"
-                        />
+              <article class="project-card">
+                <div class="project-preview task-preview">
+                  <div class="preview-window">
+                    <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                    <div class="task-layout">
+                      <aside></aside>
+                      <div class="task-content">
+                        <div class="task-row"></div><div class="task-row"></div><div class="task-row"></div>
+                        <div class="task-row short"></div><div class="task-row short"></div>
                       </div>
                     </div>
-                    <div class="form-group">
-                      <input
-                        type="text"
-                        class="form-control"
-                        placeholder="Subject"
-                      />
-                    </div>
-                    <div class="form-group">
-                      <textarea
-                        class="form-control"
-                        rows="5"
-                        placeholder="Message"
-                      ></textarea>
-                    </div>
-                    <div>
-                      <button class="btn" type="submit">Send Message</button>
-                    </div>
-                  </form>
+                  </div>
                 </div>
+                <h3>Cobweb GIS</h3>
+                <p>Interactive mapping for land and spatial analysis.</p>
+                <div class="project-links">
+                  <a href="https://cobwebgis.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> Live Demo</a>
+                  <a href="https://github.com/abubakarjr" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source Code</a>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <div class="project-preview blog-preview">
+                  <div class="preview-window">
+                    <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                    <div class="blog-layout">
+                      <div class="blog-main"></div>
+                      <div class="blog-side"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+                <h3>KASU Student Portal</h3>
+                <p>A modern, responsive academic web application.</p>
+                <div class="project-links">
+                  <a href="https://kasuportal.vercel.app/" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> Live Demo</a>
+                  <a href="https://github.com/abubakarjr" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source Code</a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="experience panel" id="experience">
+            <h2>Work Experience</h2>
+            <div class="timeline">
+              <article>
+                <span class="timeline-dot"></span>
+                <h3>ICT Officer / Lead Developer</h3>
+                <p class="company">ASAFU Group of Company <span>September 2025 - Present</span></p>
+                <p>Leading enterprise IT modernization, GIS engineering, and full-stack product delivery.</p>
+              </article>
+              <article>
+                <span class="timeline-dot"></span>
+                <h3>Local Technical Assistant</h3>
+                <p class="company">Natview Foundation <span>June 2025 - January 2026</span></p>
+                <p>Managed ODK infrastructure, field tools, biometric verification and secure data aggregation.</p>
+              </article>
+              <article>
+                <span class="timeline-dot"></span>
+                <h3>Frontend Developer Intern</h3>
+                <p class="company">Zerotech Agency / Vibes Meet <span>December 2024 - March 2025</span></p>
+                <p>Built responsive React and TypeScript interfaces with reusable components and CI/CD workflows.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="contact panel" id="contact">
+            <div class="contact-copy">
+              <h2>Get In Touch</h2>
+              <p>Have a project in mind? Feel free to get in touch. I'd love to hear from you.</p>
+              <div class="social-links">
+                <a href="https://github.com/abubakarjr" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://ng.linkedin.com/in/abubakartanko99" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://twitter.com/abubakartanko99" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
               </div>
             </div>
-          </div>
+            <form class="contact-form" action="mailto:abubakartanko99@gmail.com" method="post" enctype="text/plain">
+              <label>
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="name" placeholder="Your Name" required />
+              </label>
+              <label>
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="email" placeholder="Your Email" required />
+              </label>
+              <label class="message-field">
+                <i class="fa-solid fa-message"></i>
+                <textarea name="message" placeholder="Your Message" rows="3" required></textarea>
+              </label>
+              <button type="submit">Send Message <i class="fa-solid fa-arrow-right"></i></button>
+            </form>
+          </section>
         </div>
-        <!-- Contact End -->
       </div>
-    </div>
+    </main>
 
-    <!-- Back to Top -->
-    <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/slick/slick.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    <!-- Template Javascript -->
     <script src="js/main.js"></script>
   </body>
 </html>
